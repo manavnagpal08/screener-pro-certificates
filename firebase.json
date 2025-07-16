@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": "public", // This specifies that your web files are in the 'public' directory
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/certificate/**", // Any URL path starting with /certificate/
+        "destination": "/index.html" // Will be served by your index.html
+      },
+      {
+        "source": "**", // All other paths
+        "destination": "/index.html" // Also served by index.html (common for single-page apps)
+      }
+    ]
+  }
+}
